@@ -1,0 +1,5 @@
+{
+  "name": "Mind & Motion Monitor",
+  "description": "Comprehensive mental health and post-surgery recovery monitoring using AI-powered emotion detection and stability analysis.",
+  "requestFramePermissions": ["camera", "microphone"]
+}

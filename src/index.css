@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-sage-50: #f4f7f4;
+  --color-sage-100: #e9efe9;
+  --color-sage-200: #d3dfd3;
+  --color-sage-300: #b9ccb9;
+  --color-sage-400: #9caf88;
+  --color-sage-500: #8a9a5b;
+  --color-sage-600: #6b7a47;
+  --color-sage-700: #546039;
+  --color-sage-800: #444d30;
+  --color-sage-900: #3a412a;
+
+  --color-terracotta-50: #fef6f4;
+  --color-terracotta-100: #fdede9;
+  --color-terracotta-200: #fbdad3;
+  --color-terracotta-300: #f7bcaf;
+  --color-terracotta-400: #f1927d;
+  --color-terracotta-500: #e2725b;
+  --color-terracotta-600: #cf563e;
+  --color-terracotta-700: #ae4430;
+  --color-terracotta-800: #903a2b;
+  --color-terracotta-900: #783428;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-gray-900 bg-sage-50;
+  }
+}
